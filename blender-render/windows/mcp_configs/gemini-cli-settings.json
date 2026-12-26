@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "colab-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/pary87/colab-mcp",
+        "colab-mcp"
+      ],
+      "timeout": 60000
+    }
+  }
+}
